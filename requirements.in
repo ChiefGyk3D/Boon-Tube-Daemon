@@ -32,7 +32,7 @@ python-dateutil==4.0.0
 google-api-python-client==2.202.0
 
 # TikTok monitoring via Playwright (no TikTokApi package needed)
-playwright==1.65.2
+playwright==1.65.3
 
 # Security: Pin protobuf to 5.x for compatibility with google-api-python-client
 protobuf>=7.36.2,<8.0.0
